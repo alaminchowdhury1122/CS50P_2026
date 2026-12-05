@@ -20,12 +20,12 @@ My journey through Harvard's CS50 Introduction to Programming with Python.
 
 - OS: Kubuntu
 - Python 3
-- Editor: (tomar editor er nam)
+- Editor: vs code
 
 ## Progress
 
 - [x] Lectures 1–8
-- [ ] Problem Sets (update korbo)
+- [ ] Problem Sets 
 
 ## Author
 

@@ -1,8 +1,19 @@
-import validate
+#import validate
+#
+#email = input("What's your email? ").strip()
+#
+#if validate.email(email):
+#    print("Valid")
+#else:
+#    print("Invalid")
 
-email = input("What's your email? ").strip()
+
+import validate
+email = input("Enter your email? ").strip()
 
 if validate.email(email):
-    print("Valid")
+    print("validate")
+
 else:
-    print("Invalid")
+    print("invalid")
+

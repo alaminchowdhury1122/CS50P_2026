@@ -1,4 +1,13 @@
+#url = input("URL: ").strip()
+#
+#username = url.removeprefix("https://twitter.com/")
+#print(f"username: {username}")
+
+
+# |----------------------|
+
+import re
 url = input("URL: ").strip()
 
-username = url.replace("https://twitter.com/", "")
-print(f"username: {username}")
+username= re.sub(r"https://twitter.com/", "", url)
+print(f"Username: {username}")

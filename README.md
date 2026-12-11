@@ -14,6 +14,7 @@ My journey through Harvard's CS50 Introduction to Programming with Python.
 | `6th_chapter_Unit_Tests` | Unit Tests |
 | `7th_chapter_file_IO` | File I/O |
 | `8th_chapter_regular_expressions` | Regular Expressions |
+  `9th_chapter_OOP` | Object-Oriented Programing |
 | `Problem_Sets` | Problem set solutions |
 
 ## Environment
@@ -24,7 +25,7 @@ My journey through Harvard's CS50 Introduction to Programming with Python.
 
 ## Progress
 
-- [x] Lectures 1–8
+- [x] Lectures 1–9
 - [ ] Problem Sets 
 
 ## Author

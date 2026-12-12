@@ -1,19 +1,32 @@
-def main():
+#def main():
+#    name = get_name()
+#    house = get_house()
+#
+#    print(f"{name} from {house}")
+#
+#
+#def get_name():
+#    return input("Name: ")
+#    #name = input("Name: ")
+#    #return name
+#
+#def get_house():
+#    return input("House: ")
+#    #house = input("House: ")
+#    #return house
+#
+#if __name__ == "__main__":
+#    main()
 
-
-    name = get_name()
-    house = get_house()
-
+def main (): 
+    name, house = get_student()
     print(f"{name} from {house}")
 
 
-def get_name():
+def get_student(): 
     name = input("Name: ")
-    return name
-
-def get_house():
     house = input("House: ")
-    return house
+    return name, house
 
-if __name__ == "__main__":
+if __name__ == "__main__": 
     main()

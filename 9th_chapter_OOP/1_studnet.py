@@ -5,7 +5,7 @@ class Student:
         if not name: 
             raise ValueError("Missing name")
 
-        if house not in ["Gryfindor", "Hufflepuff", "Ravenclaw", "Slytherin"]:
+        if house not in ["Gryfindor", "Hufflepuff", "Ravenclaw", "Slytherin", "Thakurgoan"]:
             raise ValueError("Invalid house")
         self.name = name
         self.house = house

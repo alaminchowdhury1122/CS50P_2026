@@ -1,7 +1,7 @@
 # useing own class
 
 class Student:
-    def __init__(self, name, house):
+    def __init__(self, name, house, patronus):
         if not name: 
             raise ValueError("Missing name")
 

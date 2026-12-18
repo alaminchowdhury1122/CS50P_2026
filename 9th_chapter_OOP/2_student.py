@@ -16,15 +16,15 @@ class student:
          return f"{self.name} from {self.house}"
 
 
-    def main():
-        student = get_student()
-        print (f"{student.name} from {student.house}")  
-        
-    def get_student():
-        name = input("Name: ")
-        house = input ("House: ")
-        return student (name, house)
+def main():
+    student = get_student()
+    print(student)
+
+def get_student():
+    name = input("Name: ")
+    house = input ("House: ")
+    return student (name, house)
 
 
-if __name__== "__main__":
+if __name__ == "__main__":
     main()

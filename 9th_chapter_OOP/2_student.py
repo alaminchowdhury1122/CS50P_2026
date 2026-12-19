@@ -5,8 +5,9 @@ class student:
         if not name : 
             raise ValueError("Missing name")
 
-        if not house: 
-            raise ValueError("Missing House")
+        if not house in ["Gryfindor", "Hufflepuff", "Ravenclaw", "Slytherin", "Thakurgoan"]:
+            raise ValueError ("Missing house")
+            
 
         self.name= name
         self.house = house 
@@ -15,12 +16,14 @@ class student:
     def __str__(self):
      return f"{self.name} from {self.house}"
     
-    #Getter
+    @property
     def house(self):
         return self.house
 
-    #Setter
+    @house.setter
     def house(self, house):
+        if house not in ["Gryfindor", "Hufflepuff", "Ravenclaw", "Slytherin", "Thakurgoan"]:
+            raise ValueError ("Missing house")
         self.house = house
 
 

@@ -19,14 +19,13 @@ class student:
 
     @house.setter
     def house(self, house):
-        if house not in ["Gryfindor", "Hufflepuff", "Ravenclaw", "Slytherin", "Thakurgoan"]:
+        if house not in ["Gryfindor", "Hufflepuff", "Ravenclaw", "Slytherin", "Nekmord"]:
             raise ValueError ("Missing house")
         self._house = house
 
 
 def main():
     student = get_student()
-    student.house = "Number Four, Private Drive"
     print(student)
 
 def get_student():

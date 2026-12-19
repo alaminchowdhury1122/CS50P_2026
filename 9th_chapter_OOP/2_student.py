@@ -5,9 +5,6 @@ class student:
         if not name : 
             raise ValueError("Missing name")
 
-        if not house in ["Gryfindor", "Hufflepuff", "Ravenclaw", "Slytherin", "Thakurgoan"]:
-            raise ValueError ("Missing house")
-            
 
         self.name= name
         self.house = house 
@@ -18,17 +15,18 @@ class student:
     
     @property
     def house(self):
-        return self.house
+        return self._house
 
     @house.setter
     def house(self, house):
         if house not in ["Gryfindor", "Hufflepuff", "Ravenclaw", "Slytherin", "Thakurgoan"]:
             raise ValueError ("Missing house")
-        self.house = house
+        self._house = house
 
 
 def main():
     student = get_student()
+    student.house = "Number Four, Private Drive"
     print(student)
 
 def get_student():

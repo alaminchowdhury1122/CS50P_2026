@@ -9,3 +9,5 @@ class Number:
         print("The number is", random.choice(self.number))
 
 
+number = Number()
+number.sort("Your luckey number is ")

@@ -15,12 +15,12 @@
 import random
 
 class Hat: 
-    def __init__(self):
-        self.house = ["Gryfindor", "Hufflepnuff" "Revenclase", "Thakurgoan"]
+    house = ["Gryfindor", "Hufflepnuff" , "Revenclaw", "Thakurgoan"]
 
-    def sort(self, name):
-        print(name, "is in", random.choice(self.house))
+    @classmethod
+
+    def sort(cls, name):
+        print(name, "is in", random.choice(cls.house))
 
 
-hat = Hat()
-hat.sort("Al Amin Chowdhury")
+Hat.sort("Al Amin Chowdhury")

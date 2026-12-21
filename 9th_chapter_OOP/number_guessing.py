@@ -2,12 +2,11 @@ import random
 
 
 class Number:
-    def __init__(self):
-        self.number = (1,2,3,4,5,6,7,8,9,10)
+    number = (1,2,3,4,5,6,7,8,9,10)
 
-    def sort(self, number):
-        print("The number is", random.choice(self.number))
+    @classmethod
+    def sort(cls, number):
+        print("Your lyckey number is", random.choice(cls.number))
 
 
-number = Number()
-number.sort("Your luckey number is ")
+Number.sort("Lucley")
